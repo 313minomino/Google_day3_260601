@@ -103,7 +103,7 @@ def evaluate(tokens:list) -> int:
         else:
             index += 1
 
-    #前から計算する
+    #前から計算する.
     answer = 0
     tokens.insert(0, {'type': 'PLUS'}) # Insert a dummy '+' token
     index = 1
@@ -117,6 +117,7 @@ def evaluate(tokens:list) -> int:
                 print('Invalid syntax')
                 exit(1)
         index += 1
+
     return answer
 
 #()の中身を計算して配列に戻す
