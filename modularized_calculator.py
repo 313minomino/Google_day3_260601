@@ -1,6 +1,6 @@
 #! /usr/bin/python3
 
-#配列のtypeを判別する
+#リストのtypeを判別する
 def tokenize(line:list) -> list:
     tokens = []
     index = 0
@@ -153,7 +153,7 @@ def evaluate(tokens:list) -> int:
 
     return answer
 
-#()の中身を計算して配列に戻す
+#()の中身を計算する
 def parentheses_evaluate(tokens:list, index:int) -> tuple[int, int, int]:
     calculated = 0
     tokens[index]['type'] == 'END_PARENTHESES'
@@ -166,7 +166,7 @@ def parentheses_evaluate(tokens:list, index:int) -> tuple[int, int, int]:
     calculated = evaluate(tokens[start_index+1:end_index])
     return calculated, start_index, end_index
 
-#法除法を計算して配列に戻す
+#乗法除法を計算して配列に戻す
 def before_evaluate(tokens:list, index:int) -> None:
     calculated = 0
     #乗法
